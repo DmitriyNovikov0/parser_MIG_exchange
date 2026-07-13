@@ -1,4 +1,5 @@
 # .gitignore
+settings.toml
 *.log
 *.csv
 *.tmp
