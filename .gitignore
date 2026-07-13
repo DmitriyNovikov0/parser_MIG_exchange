@@ -1,0 +1,6 @@
+# .gitignore
+*.log
+*.csv
+*.tmp
+__pycache__/
+venv/
